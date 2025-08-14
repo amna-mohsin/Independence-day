@@ -41,7 +41,5 @@ It features a green-and-white patriotic theme, smooth step-by-step animations, a
 4. Click through each step and celebrate Pakistan’s independence.
 
 ## Owner
-* Developed and maintained by **Amna Mohsin** 
-* For collaborations or inquiries, connect on [LinkedIn](https://www.linkedin.com/in/amna-m98/)
 * Developed and maintained by **Amna Mohsin**  
 * For collaborations or inquiries, connect on [LinkedIn](https://www.linkedin.com/in/amna-m98/)
